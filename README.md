@@ -90,3 +90,10 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md).
 ## License
 
 MIT
+
+## Made by
+
+Orbity is made by [Ignithia](https://ignithia.be), a creative technologist.
+See it in action on my [portfolio](https://ignithia.be).
+
+Inspired by Goat1000's [TagCanvas](https://www.goat1000.com/tagcanvas.php).
