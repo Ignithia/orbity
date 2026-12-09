@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.3]
+
+### Fixed
+
+- Wrapper imports (`orbity/wrappers/ReactOrbity`, `orbity/wrappers/VueOrbity`) now work through the package `exports` map.
+
+### Changed
+
+- `react`, `react-dom` and `vue` are optional peer dependencies, and `react-dom` is no longer installed automatically.
+
 ## [1.1.2] - 2026-11-25
 
 ### Changed
